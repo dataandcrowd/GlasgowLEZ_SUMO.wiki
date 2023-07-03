@@ -1,7 +1,6 @@
 Welcome to the GlasgowLEZ wiki!
 
-
-![study_area](https://github.com/dataandcrowd/GlasgowLEZ/assets/25252172/73c11234-4de5-4a2a-85d1-e0c228b33a4a)
+![study_area](https://github.com/dataandcrowd/GlasgowLEZ/assets/25252172/5152ffdb-89f2-41c9-b745-4c74e2393340)
 
 
 
