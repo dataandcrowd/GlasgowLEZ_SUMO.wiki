@@ -4,6 +4,10 @@ Welcome to the GlasgowLEZ wiki!
 ![study_area](https://github.com/dataandcrowd/GlasgowLEZ/assets/25252172/1e141f58-ff40-402c-90e5-b324649788ed)
 
 
+![lez](https://github.com/dataandcrowd/GlasgowLEZ/assets/25252172/b8e301db-3583-4cfc-9c39-d435aca1d907)
+
+
+
 <!--
 Take a look at this website created by Scottish Environment Protection Agency (SEPA): https://informatics.sepa.org.uk/GlasgowLezPhase2/
 
